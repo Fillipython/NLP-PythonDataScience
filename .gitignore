@@ -1,0 +1,26 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local dataset / large artifacts
+*.csv
+*.zip
+*.pt
+*.bin
+*.h5
+*.keras
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
